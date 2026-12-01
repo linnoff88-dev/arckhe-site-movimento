@@ -25,7 +25,7 @@ um único `requestAnimationFrame` (registre no `MotionEngine.Loop`); só `transf
 
 Antes de inventar, procure aqui. Cada peça é um `index.html` autocontido com `PROMPT.md` (o prompt
 que a refaz), modo `?demo=1`, movimento reduzido e `data-xray` em tudo que se mexe.
-Repositório: `~/projetos/ARCKHÉ-motion-lab/pecas/` · página: https://linnoff88-dev.github.io/arckhe-/guia/
+Repositório: `~/projetos/ARCKHÉ-motion-lab/pecas/` · página: https://linnoff88-dev.github.io/arckhe-site-movimento/guia/
 
 | Peça | Serve para |
 |---|---|

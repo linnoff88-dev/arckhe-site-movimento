@@ -20,7 +20,7 @@ análise de delegaçêo Haiku × topo, guia PT/EN/ES e card no portal.
 - [ ] `cd ~/projetos/ARCKHÉ-motion-lab && node tools/testar-pecas.cjs` → `20/20 peças OK`
 - [ ] `python3 ~/.claude/skills/skill-creator-plus/scripts/validate_skill.py ~/.claude/skills/site-movimento` (ou validador equivalente) → OK
 - [ ] `docs/DELEGACAO-MODELOS.md` com tabela medida (peças Haiku × topo: 1ª passada no teste, nº de correções; críticos Haiku × topo no piloto)
-- [ ] `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-/guia/` (e `/en/`, `/es/`) → 200
+- [ ] `curl -s -o /dev/null -w '%{http_code}' https://linnoff88-dev.github.io/arckhe-site-movimento/guia/` (e `/en/`, `/es/`) → 200
 - [ ] portal: commit com o card no `origin` (hash no relatório)
 
 **Regressêo**
