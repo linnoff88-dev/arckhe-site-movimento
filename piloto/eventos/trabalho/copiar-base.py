@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Copia a home do eventos.ARCKHÉ.pro (repo ARCKHÉeventos, só leitura) para o piloto e reescreve os
-caminhos: assets locais viram relativos (o piloto vive em /site-movimento/piloto/eventos/ no Pages);
+caminhos: assets locais viram relativos (o piloto vive em /arckhe-site-movimento/piloto/eventos/ no Pages);
 links para outras páginas do eventos viram absolutos para o site no ar."""
 import os, re, shutil
 

@@ -20,8 +20,8 @@ Piloto en línea (copia de prueba de la home de eventos.ARCKHÉ.pro con películ
 
 ```bash
 git clone https://github.com/linnoff88-dev/site-movimento ~/projetos/site-movimento
-ln -s ~/projetos/site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
-bash ~/.claude/skills/site-movimento/tests/motores-contrato.sh     # 4/4 motores OK
+ln -s ~/projetos/arckhe-site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
+bash ~/.claude/skills/arckhe-site-movimento/tests/motores-contrato.sh     # 4/4 motores OK
 ```
 
 Después, en Claude Code: `/site-movimento` con tus referencias adjuntas.
@@ -30,11 +30,11 @@ Después, en Claude Code: `/site-movimento` con tus referencias adjuntas.
 
 | Carpeta | Qué es |
 |---|---|
-| `skill/site-movimento/SKILL.md` | los siete pasos y las compuertas |
-| `skill/site-movimento/referencias/` | referencias, motores, página, capa de movimiento, críticos, texto y delegación (medida) |
-| `skill/site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (mismo contrato) e `imagem_local.py` |
-| `skill/site-movimento/scripts/` | keyframes por aproximación, hoja, vector, película, loop, fijación, cortes, montaje, suavizado, continuidad, capturas, críticos, verificación y compuerta de texto |
-| `skill/site-movimento/runtime/` | `motor-rolagem.js` (canvas + cuadros) y `chave-movimento.js` (Detenido / Activo / Rayos X) |
+| `skill/arckhe-site-movimento/SKILL.md` | los siete pasos y las compuertas |
+| `skill/arckhe-site-movimento/referencias/` | referencias, motores, página, capa de movimiento, críticos, texto y delegación (medida) |
+| `skill/arckhe-site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (mismo contrato) e `imagem_local.py` |
+| `skill/arckhe-site-movimento/scripts/` | keyframes por aproximación, hoja, vector, película, loop, fijación, cortes, montaje, suavizado, continuidad, capturas, críticos, verificación y compuerta de texto |
+| `skill/arckhe-site-movimento/runtime/` | `motor-rolagem.js` (canvas + cuadros) y `chave-movimento.js` (Detenido / Activo / Rayos X) |
 | `piloto/eventos/` | el piloto publicado y, en `trabalho/`, los keyframes, guion, ledger y scripts que lo armaron |
 | `guia/` | esta guía en PT, EN y ES |
 
@@ -59,7 +59,7 @@ Después, en Claude Code: `/site-movimento` con tus referencias adjuntas.
 
 Construir piezas con gusto quedó con el modelo más fuerte (8 de 10 aprobadas a ciegas contra 2 de 5 del
 modelo menor). Los tres críticos dieron los mismos veredictos en los dos modelos. Detalles en
-[`skill/site-movimento/referencias/7-delegacao.md`](skill/site-movimento/referencias/7-delegacao.md) (en portugués).
+[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md) (en portugués).
 
 ## Ver también
 

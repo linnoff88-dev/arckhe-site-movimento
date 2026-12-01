@@ -20,8 +20,8 @@ Live pilot (test copy of the eventos.ARCKHÉ.pro home with a film at the opening
 
 ```bash
 git clone https://github.com/linnoff88-dev/site-movimento ~/projetos/site-movimento
-ln -s ~/projetos/site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
-bash ~/.claude/skills/site-movimento/tests/motores-contrato.sh     # 4/4 engines OK
+ln -s ~/projetos/arckhe-site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
+bash ~/.claude/skills/arckhe-site-movimento/tests/motores-contrato.sh     # 4/4 engines OK
 ```
 
 Then, in Claude Code: `/site-movimento` with your references attached.
@@ -30,11 +30,11 @@ Then, in Claude Code: `/site-movimento` with your references attached.
 
 | Folder | What it is |
 |---|---|
-| `skill/site-movimento/SKILL.md` | the seven steps and the gates |
-| `skill/site-movimento/referencias/` | references, engines, page, motion layer, critics, text and delegation (measured) |
-| `skill/site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (same contract) and `imagem_local.py` |
-| `skill/site-movimento/scripts/` | keyframes by approximation, sheet, vector, film, loop, pinning, cuts, assembly, smoothing, continuity, captures, critics, verification and text gate |
-| `skill/site-movimento/runtime/` | `motor-rolagem.js` (canvas + frames) and `chave-movimento.js` (Off / On / X-ray) |
+| `skill/arckhe-site-movimento/SKILL.md` | the seven steps and the gates |
+| `skill/arckhe-site-movimento/referencias/` | references, engines, page, motion layer, critics, text and delegation (measured) |
+| `skill/arckhe-site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (same contract) and `imagem_local.py` |
+| `skill/arckhe-site-movimento/scripts/` | keyframes by approximation, sheet, vector, film, loop, pinning, cuts, assembly, smoothing, continuity, captures, critics, verification and text gate |
+| `skill/arckhe-site-movimento/runtime/` | `motor-rolagem.js` (canvas + frames) and `chave-movimento.js` (Off / On / X-ray) |
 | `piloto/eventos/` | the published pilot and, in `trabalho/`, the keyframes, script, ledger and scripts that built it |
 | `guia/` | this guide in PT, EN and ES |
 
@@ -59,7 +59,7 @@ Then, in Claude Code: `/site-movimento` with your references attached.
 
 Building pieces with taste stayed with the stronger model (8 of 10 approved blind against 2 of 5 for the
 smaller model). The three critics gave the same verdicts on both models. Details in
-[`skill/site-movimento/referencias/7-delegacao.md`](skill/site-movimento/referencias/7-delegacao.md) (in Portuguese).
+[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md) (in Portuguese).
 
 ## See also
 

@@ -59,7 +59,7 @@ página nunca é.
 
 ```bash
 S=~/.claude/skills/site-movimento
-export TRABALHO=~/projetos/output/site-movimento/<slug>      # uma pasta por site; o ledger mora aqui
+export TRABALHO=~/projetos/output/arckhe-site-movimento/<slug>      # uma pasta por site; o ledger mora aqui
 mkdir -p "$TRABALHO"/{refs,kf,filme,loops,site,criticos,fotos}
 command -v ffmpeg ffprobe python3 node >/dev/null && echo ferramentas-ok
 python3 -c "import numpy, PIL" 2>/dev/null || pip install numpy pillow             # SSIM, folhas, quadros

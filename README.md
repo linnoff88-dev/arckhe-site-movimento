@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ Site em Movimento
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -26,8 +26,8 @@ Piloto no ar (cêÂ³pia de teste da home do eventos.ARCKHÉ.pro com filme na 
 
 ```bash
 git clone https://github.com/linnoff88-dev/site-movimento ~/projetos/site-movimento
-ln -s ~/projetos/site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
-bash ~/.claude/skills/site-movimento/tests/motores-contrato.sh     # 4/4 motores OK
+ln -s ~/projetos/arckhe-site-movimento/skill/site-movimento ~/.claude/skills/site-movimento
+bash ~/.claude/skills/arckhe-site-movimento/tests/motores-contrato.sh     # 4/4 motores OK
 ```
 
 Depois, no Claude Code: `/site-movimento` com as suas referêÂªncias anexadas.
@@ -36,11 +36,11 @@ Depois, no Claude Code: `/site-movimento` com as suas referêÂªncias anexada
 
 | Pasta | O que êÂ© |
 |---|---|
-| `skill/site-movimento/SKILL.md` | os sete passos e os portêÂµes |
-| `skill/site-movimento/referencias/` | referêÂªncias, motores, pêÂ¡gina, camada de movimento, crêÂ­ticos, texto e delegaêÂ§êÂ£o (medida) |
-| `skill/site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (mesmo contrato) e `imagem_local.py` |
-| `skill/site-movimento/scripts/` | keyframes por aproximaêÂ§êÂ£o, folha, vetor, filme, loop, fixaêÂ§êÂ£o, cortes, montagem, suavizaêÂ§êÂ£o, continuidade, capturas, crêÂ­ticos, verificaêÂ§êÂ£o e portêÂ£o de texto |
-| `skill/site-movimento/runtime/` | `motor-rolagem.js` (canvas + quadros) e `chave-movimento.js` (Parado / Ligado / Raio-X) |
+| `skill/arckhe-site-movimento/SKILL.md` | os sete passos e os portêÂµes |
+| `skill/arckhe-site-movimento/referencias/` | referêÂªncias, motores, pêÂ¡gina, camada de movimento, crêÂ­ticos, texto e delegaêÂ§êÂ£o (medida) |
+| `skill/arckhe-site-movimento/motores/` | `kling.sh`, `agnes.sh`, `kie.sh`, `custom.sh` (mesmo contrato) e `imagem_local.py` |
+| `skill/arckhe-site-movimento/scripts/` | keyframes por aproximaêÂ§êÂ£o, folha, vetor, filme, loop, fixaêÂ§êÂ£o, cortes, montagem, suavizaêÂ§êÂ£o, continuidade, capturas, crêÂ­ticos, verificaêÂ§êÂ£o e portêÂ£o de texto |
+| `skill/arckhe-site-movimento/runtime/` | `motor-rolagem.js` (canvas + quadros) e `chave-movimento.js` (Parado / Ligado / Raio-X) |
 | `piloto/eventos/` | o piloto publicado e, em `trabalho/`, os keyframes, roteiro, ledger e scripts que o montaram |
 | `guia/` | este guia em PT, EN e ES |
 
@@ -65,7 +65,7 @@ Depois, no Claude Code: `/site-movimento` com as suas referêÂªncias anexada
 
 Construir peêÂ§as com gosto ficou com o modelo mais forte (8 de 10 aprovadas êÂ s cegas contra 2 de 5 do
 modelo menor). Os trêÂªs crêÂ­ticos deram os mesmos vereditos nos dois modelos. Detalhes em
-[`skill/site-movimento/referencias/7-delegacao.md`](skill/site-movimento/referencias/7-delegacao.md).
+[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md).
 
 ## Veja tambêÂ©m
 
@@ -78,6 +78,6 @@ Aberto e gratuito êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
