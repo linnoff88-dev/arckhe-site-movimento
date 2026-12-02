@@ -49,7 +49,7 @@ h = h.replace('<main>', filme, 1)
 video = ('<figure class="news-painel"><video aria-hidden="true" autoplay data-xray="painel que atualiza · loop de 5 s, começa e termina no mesmo quadro" '
          'data-xray-cost="30" data-xray-tool="kling" loop muted playsinline poster="assets/painel.jpg" preload="metadata">'
          '<source src="assets/painel.webm" type="video/webm"/><source src="assets/painel.mp4" type="video/mp4"/></video></figure>')
-marca = '<a class="botao-news" href="https://news.ARCKHÉ.pro/">Ler o ARCKHÉ News</a>'
+marca = '<a class="botao-news" href="https://news.ARCKHÉ AI/">Ler o ARCKHÉ News</a>'
 assert marca in h
 h = h.replace(marca, marca + video, 1)
 

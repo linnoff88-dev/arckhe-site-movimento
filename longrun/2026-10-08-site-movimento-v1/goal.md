@@ -6,7 +6,7 @@
 ## Resultado
 Skill nova `site-movimento` (site cujo topo é um filme que anda com a rolagem + motion graphics em código,
 motor de vídeo trocável: kling | agnes | kie | custom | código puro), projeto público `linnoff88-dev/site-movimento`
-com piloto (cópia da home do eventos.ARCKHÉ.pro com filme Kling), 15 peças novas no ARCKHÉ-motion-lab,
+com piloto (cópia da home do eventos.ARCKHÉ AI com filme Kling), 15 peças novas no ARCKHÉ-motion-lab,
 análise de delegaçêo Haiku × topo, guia PT/EN/ES e card no portal.
 
 ## Critérios de pronto (verificáveis)

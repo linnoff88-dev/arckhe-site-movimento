@@ -14,7 +14,7 @@ Sitio en Movimiento es una skill para Claude Code (y Codex) que arma un sitio cu
 
 Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-site-movimento/guia/es/**
 
-Piloto en línea (copia de prueba de la home de eventos.ARCKHÉ.pro con película en la apertura): **https://linnoff88-dev.github.io/arckhe-site-movimento/arckhe-/piloto/eventos/**
+Piloto en línea (copia de prueba de la home de eventos.ARCKHÉ AI con película en la apertura): **https://linnoff88-dev.github.io/arckhe-site-movimento/arckhe-/piloto/eventos/**
 
 ## Instalar
 

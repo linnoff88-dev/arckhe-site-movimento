@@ -146,7 +146,7 @@
     .then(function () {
       var ctrl = window.AbortController ? new AbortController() : null;
       if (ctrl) setTimeout(function () { ctrl.abort(); }, 4000);
-      return fetch('https://news.ARCKHÉ.pro/content-index.json', ctrl ? { signal: ctrl.signal } : {});
+      return fetch('https://news.ARCKHÉ AI/content-index.json', ctrl ? { signal: ctrl.signal } : {});
     })
     .then(function (r) { return r && r.ok ? r.json() : null; })
     .then(function (d) {
