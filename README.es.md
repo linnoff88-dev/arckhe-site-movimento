@@ -67,4 +67,4 @@ modelo menor). Los tres críticos dieron los mismos veredictos en los dos modelo
 
 ---
 
-Abierto y gratuito · [ARCKHÉ AI](https://ARCKHÉ AI)
+Abierto y gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

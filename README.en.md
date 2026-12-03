@@ -67,4 +67,4 @@ smaller model). The three critics gave the same verdicts on both models. Details
 
 ---
 
-Open and free · [ARCKHÉ AI](https://ARCKHÉ AI)
+Open and free · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
