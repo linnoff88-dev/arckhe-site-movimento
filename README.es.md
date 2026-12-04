@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Sitio en Movimiento](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/es/)
+[![Sitio en Movimiento](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/)](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/es/)
 
 ## Qué es
 
@@ -59,7 +59,7 @@ Después, en Claude Code: `/site-movimento` con tus referencias adjuntas.
 
 Construir piezas con gusto quedó con el modelo más fuerte (8 de 10 aprobadas a ciegas contra 2 de 5 del
 modelo menor). Los tres críticos dieron los mismos veredictos en los dos modelos. Detalles en
-[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md) (en portugués).
+[`https://linnoff88-dev.github.io/arckhe-site-movimento/`](https://linnoff88-dev.github.io/arckhe-site-movimento/) (en portugués).
 
 ## Ver también
 

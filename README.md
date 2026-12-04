@@ -59,7 +59,7 @@ Depois, no Claude Code: `/site-movimento` com as suas referências anexadas.
 
 Construir peças com gosto ficou com o modelo mais forte (8 de 10 aprovadas às cegas contra 2 de 5 do
 modelo menor). Os três críticos deram os mesmos vereditos nos dois modelos. Detalhes em
-[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md).
+[`https://linnoff88-dev.github.io/arckhe-site-movimento/`](https://linnoff88-dev.github.io/arckhe-site-movimento/).
 
 ## Veja também
 

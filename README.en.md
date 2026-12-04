@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Site em Movimento](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/en/)
+[![Site em Movimento](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/)](https://linnoff88-dev.github.io/arckhe-site-movimento/guia/en/)
 
 ## What it is
 
@@ -59,7 +59,7 @@ Then, in Claude Code: `/site-movimento` with your references attached.
 
 Building pieces with taste stayed with the stronger model (8 of 10 approved blind against 2 of 5 for the
 smaller model). The three critics gave the same verdicts on both models. Details in
-[`skill/arckhe-site-movimento/referencias/7-delegacao.md`](skill/arckhe-site-movimento/referencias/7-delegacao.md) (in Portuguese).
+[`https://linnoff88-dev.github.io/arckhe-site-movimento/`](https://linnoff88-dev.github.io/arckhe-site-movimento/) (in Portuguese).
 
 ## See also
 
