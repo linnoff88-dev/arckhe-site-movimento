@@ -14,7 +14,7 @@ Site em Movimento é uma skill para o Claude Code (e o Codex) que monta um site 
 
 Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-site-movimento/guia/**
 
-Piloto no ar (cópia de teste da home do eventos.https://linnoff88-dev.github.io/arckhe-site-movimento com filme na abertura): **https://linnoff88-dev.github.io/arckhe-site-movimento/piloto/eventos/**
+Piloto no ar (cópia de teste da home do eventos.https://linnoff88-dev.github.io/arckhe-site-movimento/ com filme na abertura): **https://linnoff88-dev.github.io/arckhe-site-movimento/piloto/eventos/**
 
 ## Instalar
 
@@ -59,7 +59,7 @@ Depois, no Claude Code: `/site-movimento` com as suas referências anexadas.
 
 Construir peças com gosto ficou com o modelo mais forte (8 de 10 aprovadas às cegas contra 2 de 5 do
 modelo menor). Os três críticos deram os mesmos vereditos nos dois modelos. Detalhes em
-[`https://linnoff88-dev.github.io/arckhe-site-movimento/`](https://linnoff88-dev.github.io/arckhe-site-movimento/).
+[`https://linnoff88-dev.github.io/arckhe-site-movimento/](https://linnoff88-dev.github.io/arckhe-site-movimento/).
 
 ## Veja também
 
@@ -67,4 +67,4 @@ modelo menor). Os três críticos deram os mesmos vereditos nos dois modelos. De
 
 ---
 
-Aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-site-movimento)
+Aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-site-movimento/)

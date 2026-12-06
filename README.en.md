@@ -14,7 +14,7 @@ Site em Movimento is a skill for Claude Code (and Codex) that builds a site whos
 
 Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-site-movimento/guia/en/**
 
-Live pilot (test copy of the eventos.ARCKHÉ AI home with a film at the opening): **https://linnoff88-dev.github.io/arckhe-site-movimento/arckhe-/piloto/eventos/**
+Live pilot (test copy of the eventos.ARCKHÉ AI home with a film at the opening): **https://linnoff88-dev.github.io/arckhe-site-movimento/piloto/eventos/**
 
 ## Install
 
@@ -59,7 +59,7 @@ Then, in Claude Code: `/site-movimento` with your references attached.
 
 Building pieces with taste stayed with the stronger model (8 of 10 approved blind against 2 of 5 for the
 smaller model). The three critics gave the same verdicts on both models. Details in
-[`https://linnoff88-dev.github.io/arckhe-site-movimento/`](https://linnoff88-dev.github.io/arckhe-site-movimento/) (in Portuguese).
+[`https://linnoff88-dev.github.io/arckhe-site-movimento/](https://linnoff88-dev.github.io/arckhe-site-movimento/) (in Portuguese).
 
 ## See also
 
